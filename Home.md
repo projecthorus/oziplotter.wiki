@@ -1,5 +1,5 @@
 # OziPlotter - Project Horus's Offline Balloon Tracking System
-OziPlotter is an interface between [Project Horus's](www.areg.org.au/archives/category/activities/project-horus) [Ground Station & Chase-Car Utilities](https://github.com/projecthorus/horus_utils) and the [OziExplorer](http://www.oziexplorer.com/au/) mapping software.
+OziPlotter is an interface between [Project Horus's](http://www.areg.org.au/archives/category/activities/project-horus) [Ground Station & Chase-Car Utilities](https://github.com/projecthorus/horus_utils) and the [OziExplorer](http://www.oziexplorer.com/au/) mapping software.
 OziPlotter was designed as a means of plotting balloon payload position & flight path predictions on a map, without requiring an internet connection. This is quite important when chasing balloons in remote areas of Australia!
 
 ![Chasing a radiosonde..](https://raw.githubusercontent.com/projecthorus/oziplotter/master/doc/images/sonde_chase.jpg)
