@@ -6,6 +6,11 @@
 ## Software Dependencies
 There are numerous dependencies required for OziPlotter to work. Make sure all of the following are satisfied before attempting to run OziPlotter.
 
+### This software!
+Either do a git clone, or download the zip file of this repository [from here](https://github.com/projecthorus/oziplotter/archive/master.zip).
+
+Make a directory called 'oziplotter' and unzip the contents of master.zip into it. The following instructions will get you to copy various files into the directory structure within this folder. 
+
 ### OziExplorer
 OziExplorer is the mapping engine where all the payload position info is plotted. It's getting a bit long in the tooth now, but is quite reliable and supports reading many offline map formats (i.e. the ECW format which most Australian Topographic maps are supplied in). 
 
@@ -31,7 +36,7 @@ The OziAPI-Java library is used to provide a wrapper around OziAPI.dll, and henc
 ### Python 2.7 (via Anaconda Python)
 Python is used to [gather wind data](./bin/get_wind_data.py) from the NOAA NOMADS servers. Currently most of the Project Horus software ecosystem only works on Python 2.7 (sorry about that...)
 
-We recommend the use of the [Anaconda Python Distrbution](https://www.anaconda.com/download/#windows) as a means of obtaining Python under Windows. The latest Python 2.7 release *should* work, though if you wish to use the Horus Ground Station utilities, I suggest using the older [2.3.0 version](https://repo.continuum.io/archive/Anaconda-2.3.0-Windows-x86.exe) until I can update everything to work with the latest.
+We recommend the use of the [Anaconda Python Distribution](https://www.anaconda.com/download/#windows) as a means of obtaining Python under Windows. Make sure to download the Python 2.7 version!
 
 #### Required Python Libraries
 After installing Anaconda, open a command prompt and run the following commands to install various required libraries:
