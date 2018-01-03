@@ -78,4 +78,4 @@ Once you've done all of the above, you should have the following files within `.
 
 
 
-Next: [Configuration](./02_Configuration.md)
+Next: [Configuration](https://github.com/projecthorus/oziplotter/wiki/2---Configuration)
