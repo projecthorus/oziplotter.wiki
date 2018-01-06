@@ -19,6 +19,7 @@ The [horus_utils](https://github.com/projecthorus/horus_utils/wiki) repository c
 
 Supported data sources include:
 * dl-fldigi, for tracking a payload transmitting UKHAS-standard telemetry via RTTY or other modulation.
+* Data from the [Habitat online balloon tracker](https://tracker.habhub.org/), via the HabitatBridge application.
 * Project Horus Mission Control Payloads, which transmit a binary telemetry format via LoRa modules.
 * Decoded radiosonde telemetry, via radiosonde_auto_rx (see below)
 
