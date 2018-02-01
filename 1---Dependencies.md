@@ -27,6 +27,11 @@ OziPlotter is written in Java, and must be compiled before use. Because the OziA
 * Download a 32-bit version (Windows x86) of the JDK here: http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
   * JDK 7 & 8 should be OK, JDK 9 hasn't been tested.
 
+Once installed, you will need to add the JDK's `bin` directory to your system PATH environment variable.
+* Locate the bin directory (should be in C:\Program Files (x86)\Java\jdk<version>\bin). Copy this directory.
+* In the system control panel, go to System -> Advanced System Settings -> Environment Variables
+* Edit the 'Path' *System* variable, and add the JDK bin path to the end. Note that each path entry will need to be separated by a semicolon.
+
 #### OziAPI-Java
 The OziAPI-Java library is used to provide a wrapper around OziAPI.dll, and hence allow plotting of data into OziExplorer. 
 
