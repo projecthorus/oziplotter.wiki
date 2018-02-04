@@ -81,6 +81,7 @@ Once you've done all of the above, you should have the following files within `.
 * Enter the `./src/` directory and run `make.bat`.
 * If all went well, you will just see 'Press any key to continue....'
 
-
+## TIME ZONE WARNING
+Because of issues within the predictor software, your system time-zone *must be set to UTC*. Otherwise the predictor will use incorrect wind data, and your predictions will be wrong. 
 
 Next: [Configuration](https://github.com/projecthorus/oziplotter/wiki/2---Configuration)
