@@ -15,7 +15,7 @@ Predictions are run for both the expected flight parameters (i.e. predicted burs
 OziPlotter has been one of the main reasons why Project Horus has had such a good track record of payload recovery, and we figured it's now about time we shared this software with the wider High-Altitude Ballooning community. We hope it will prove useful to other high-altitude ballooning projects. 
 
 ## Setup & Operation
-Setup & use of OziPlotter is somewhat involved, and requires a number of specific dependencies. OziPlotter currently can only be run under Microsoft Windows 7 (Win 10 may work, but hasn't been tested).
+Setup & use of OziPlotter is somewhat involved, and requires a number of specific dependencies. OziPlotter currently can only be run under Microsoft Windows 7 or 10.
 
 Detailed setup & operation instructions are available within the 'doc' directory. Please read through and follow the instructions in these files.
 
