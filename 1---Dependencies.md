@@ -44,9 +44,11 @@ Python is used to [gather wind data](./bin/get_wind_data.py) from the NOAA NOMAD
 We recommend the use of the [Anaconda Python Distribution](https://www.anaconda.com/download/#windows) as a means of obtaining Python under Windows. Make sure to download the Python 2.7 version!
 
 #### Required Python Libraries
-After installing Anaconda, open a command prompt and run the following commands to install various required libraries:
-* `pip install pydap==3.1.1`
+After installing Anaconda, open an *administrator* command prompt and run the following commands to install various required libraries:
+* `conda install gdal`
 * `pip install crcmod`
+
+Note that on Windows you also need to install the [Visual C++ 2008 Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=26368&ranMID=24542&ranEAID=TnL5HPStwNw&ranSiteID=TnL5HPStwNw-LlmdBk4XVrcPuOVDR8ONKA&tduid=(01174a65b485bdf3885d3de68395d4e3)(256380)(2459594)(TnL5HPStwNw-LlmdBk4XVrcPuOVDR8ONKA)()) for GDAL to import in Python correctly.
 
 ### CUSF Standalone Predictor
 The [Cambridge University Spaceflight Standalone Predictor](https://github.com/jonsowman/cusf-standalone-predictor) is used to run flight path predictions. Unfortunately, no Windows binary release is available.
