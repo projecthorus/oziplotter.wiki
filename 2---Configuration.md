@@ -6,9 +6,9 @@ A number of files must be edited prior to using OziPlotter. The following sectio
 ['WindGrabber.bat'](https://github.com/projecthorus/oziplotter/blob/master/WindGrabber.bat) is used to collect portions of NOAA's Global Forecast System wind model, for use in running balloon flight path predictions.
 
 Line 7 of this file must be edited, setting the appropriate latitude and longitude:
-`python src/get_wind_data.py --lat=-33 --lon=139 --latdelta=10 --londelta=10 -v -f 24 -r 0p50`
+`python src/get_wind_data.py --lat=-33 --lon=139 --latdelta=10 --londelta=10 -f 24 -r 0p25_1hr`
 
-Refer to the [documentation for get_wind_data.py](https://github.com/projecthorus/oziplotter/blob/master/src/get_wind_data.py#L21) for more information on the command line options used.
+Refer to the [documentation for get_wind_data.py](https://github.com/projecthorus/oziplotter/blob/master/src/get_wind_data.py) for more information on the command line options used.
 
 ## OziPlotter.conf
 ['OziPlotter.conf'](https://github.com/projecthorus/oziplotter/blob/master/OziPlotter.conf) contains parameters relating to the balloon flight itself. For accurate predictions, these parameters must be changed based on your flight profile:
