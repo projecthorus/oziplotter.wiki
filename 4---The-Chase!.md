@@ -28,8 +28,9 @@ Test everything as much as possible! As a very non-exhaustive list:
  * Can you download wind data for your area with [WindGrabber](https://github.com/projecthorus/oziplotter/wiki/2---Configuration#windgrabberbat), and do you see flight path predictions show up on the map? 
 
 I would also strongly suggest having a look at some of the ['sidecar' utilities](https://github.com/projecthorus/horus_utils/wiki#sidecar-applications) available from the [horus_utils](https://github.com/projecthorus/horus_utils/wiki) repository. In particular:
-  * ChaseTracker - To plot your chase-cars position onto the HabHub tracker map - this lets those watching from home know where you are, and join in on the fun!
+  * ChaseTracker - To plot your chase-cars position onto the HabHub tracker map - this lets those watching from home know where you are, and join in on the fun! You may need to use software like [Franson GPSGate](http://gpsgate.com/products/gpsgate_client) to split a single GPS between OziExplorer and ChaseTracker.
   * 'SummaryGUI' - for displaying a quick-look view of payload statistics (altitude, speed, ascent rate). If you're running ChaseTracker, this display will also show you the position of the payload relative to the car - it lets you know where to look!
+For SummaryGUI to work, you need a source of 'Payload Summary' packets. [OziMux](https://github.com/projecthorus/horus_utils/wiki#data-selection---ozimux) can produce these, as can radiosonde_auto_rx, with the right [configuration settings](https://github.com/projecthorus/radiosonde_auto_rx/wiki/Configuration-Settings#payload-summary-output). 
 
 ## On the Launch Day (Before Launch!)
  * Download the latest wind data!
@@ -41,8 +42,19 @@ I would also strongly suggest having a look at some of the ['sidecar' utilities]
  * Fire up your receiver software, and OziPlotter - make sure data is appearing on the map!
 
 ## After Launch - Chasing the balloon
+With OziPlotter up and running, you should be looking at a map similar to the following:
+
 ![OziPlotter in action](https://github.com/projecthorus/oziplotter/raw/master/doc/images/oziplotter_example.jpg)
- * 
+
+* The red arrows shows where you are (based on GPS), and the direction you are driving.
+* The green line shows where the payload has been, and the 'Payload' marker shows where the payload is right now.
+* The orange line shows the payload's predicted flight path, based on the data you have entered. Parameters like the ascent and descent rate will be updated based on what the payload is actually doing.
+* The red line shows where the payload will go if the balloon bursts (or is cut away!) *right now*. Useful to know if you have a remotely controllable cutdown device!
+* At the bottom right of the screen, the SummaryGUI application is shown. If the 'Payload Data Age' field turns yellow or red, it means there hasn't been any new telemetry data for a while - you should probably check on that!
+
+As the flight progresses, and your guesses on burst altitude and descent rate turn into real data, the predicted landing location *will* move around. Your main objective should be to get as close to that landing position as possible, and continue to follow it throughout the flight. With luck, you'll be in place to watch the payloads land!
+
+Good Luck!
 
 
-TBC. :-)
+
