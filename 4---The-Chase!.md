@@ -17,7 +17,8 @@ You will need at least the following equipment in your balloon chase car:
    * Some kind of SSB radio, to [receive RTTY telemetry using dl-fldigi](http://ukhas.org.uk/guides:tracking_guide).
    * A Raspberry Pi + RTLSDR, running [radiosonde_auto_rx](https://github.com/projecthorus/radiosonde_auto_rx/wiki) (This will need to be on the same network as the laptop computer!)
    * Some form of LoRa receiver, either using Dave's [LoRa Gateway](http://www.daveakerman.com/?p=1719) or the Project Horus [LoRaUDPServer](https://github.com/projecthorus/horus_utils/wiki#loraudpserver). 
- * A GPS receiver of some sort, so you can see your own position in OziExplorer. There's some information on how to set up a GPS with OziExplorer [available here](http://www.oziexplorer3.com/eng/faq_gps.html).
+* Antenna - For most balloon chases a simple 1/4-wave monopole on a mag-mount is sufficient. If you are far away from the payload when it lands it helps to have a higher gain antenna to switch in to get better signal. I use a [Diamond CR-77](http://www.strictlyham.com.au/diamond-cr-77) for most of the chase, and switch to a [NR-770HB](http://www.strictlyham.com.au/diamond-nr-770hb) if I need more gain. 
+* A GPS receiver of some sort, so you can see your own position in OziExplorer. There's some information on how to set up a GPS with OziExplorer [available here](http://www.oziexplorer3.com/eng/faq_gps.html).
 
 ## Before the Launch Day
 Test everything as much as possible! As a very non-exhaustive list:
