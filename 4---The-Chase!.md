@@ -53,9 +53,9 @@ With OziPlotter up and running, you should be looking at a map similar to the fo
 * The red line shows where the payload will go if the balloon bursts (or is cut away!) *right now*. Useful to know if you have a remotely controllable cutdown device!
 * At the bottom right of the screen, the SummaryGUI application is shown. If the 'Payload Data Age' field turns yellow or red, it means there hasn't been any new telemetry data for a while - you should probably check on that!
 
-As the flight progresses, and your guesses on burst altitude and descent rate turn into real data, the predicted landing location *will* move around. Your main objective should be to get as close to that landing position as possible, and continue to follow it throughout the flight. With luck, you'll be in place to watch the payloads land!
+As the flight progresses, and your guesses on burst altitude and descent rate turn into real data, the predicted landing location *will* move around. Your main objective should be to get as close to that predicted landing position as possible, and continue to follow it throughout the flight. With luck, you'll be in place to watch the payload land!
 
-Good Luck!
+Good Hunting!
 
 
 
