@@ -30,8 +30,8 @@ Documentation on how the Horus Utilities are used is available [here](https://gi
 ## Radiosonde Auto RX
 Along with launching our own High Altitude balloons, we also go hunting radiosondes launched by the local Bureau of Meteorology. The ['radiosonde_auto_rx' radiosonde decoding software](https://github.com/projecthorus/radiosonde_auto_rx/) uses a RTLSDR to automatically search for radiosonde transmissions, decodes them, and plots data to APRS-IS and the [Habitat online tracker](http://tracker.habhub.org). It can also output data in OziPlotter compatible format!
 
-The OziPlotter output must be enabled in the [auto_rx configuration file](https://github.com/projecthorus/radiosonde_auto_rx/wiki/Configuration-Settings). As with the above applications, you can either push data directly to OziPlotter, or via OziMux. As auto_rx is intended to run on a standalone Raspberry Pi, you will need to specify both the destination IP address, and the destination UDP port (either 8942, or 55681, if sending via OziMux).
-
+The OziPlotter output must be enabled in the [auto_rx configuration file](https://github.com/projecthorus/radiosonde_auto_rx/wiki/Configuration-Settings#sending-payload-data-to-oziplotter--ozimux). As with the above applications, you can either push data directly to OziPlotter, or via OziMux. The `ozi_enabled` setting in the config file must be set to `True` for this function to operate.
+If sending data directly from radiosonde_auto_rx to OziPlotter, set `ozi_port` to 8942. If you are using the OziMux utility, set `ozi_port` to 55681.
 
 
 Next: [Chasing a balloon!](https://github.com/projecthorus/oziplotter/wiki/4---The-Chase!)
