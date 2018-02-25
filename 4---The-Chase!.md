@@ -27,6 +27,10 @@ Test everything as much as possible! As a very non-exhaustive list:
  * Check all the data-flows work as expected - can you receive telemetry from a RTTY/LoRA/Radiosonde payload and have a position end up on the map?
  * Can you download wind data for your area with [WindGrabber](https://github.com/projecthorus/oziplotter/wiki/2---Configuration#windgrabberbat), and do you see flight path predictions show up on the map? 
 
+I would also strongly suggest having a look at some of the ['sidecar' utilities](https://github.com/projecthorus/horus_utils/wiki#sidecar-applications) available from the [horus_utils](https://github.com/projecthorus/horus_utils/wiki) repository. In particular:
+  * ChaseTracker - To plot your chase-cars position onto the HabHub tracker map - this lets those watching from home know where you are, and join in on the fun!
+  * 'SummaryGUI' - for displaying a quick-look view of payload statistics (altitude, speed, ascent rate). If you're running ChaseTracker, this display will also show you the position of the payload relative to the car - it lets you know where to look!
+
 ## On the Launch Day (Before Launch!)
  * Download the latest wind data!
  * Configure oziplotter.conf with the particular for your flight, including:
@@ -34,8 +38,11 @@ Test everything as much as possible! As a very non-exhaustive list:
    * Expected [Burst Altitude](http://habhub.org/calc/)
    * Expected Descent Rate - Calculator for this at the bottom of [this page](http://www.randomengineering.co.uk/Random_Aerospace/Parachutes.html).
  * Check all your payloads are working before launch! Do they have GPS lock? Are they reporting a sensible position? If they report battery voltage, is it as expected? 
+ * Fire up your receiver software, and OziPlotter - make sure data is appearing on the map!
 
-
+## After Launch - Chasing the balloon
+![OziPlotter in action](https://github.com/projecthorus/oziplotter/raw/master/doc/images/oziplotter_example.jpg)
+ * 
 
 
 TBC. :-)
