@@ -21,7 +21,8 @@ You will need at least the following equipment in your balloon chase car:
 
 ## Before the Launch Day
 Test everything as much as possible! As a very non-exhaustive list:
- * Make sure telemetry payloads and radio receivers work as expected.
+ * Make sure telemetry payloads and radio receivers work as expected. 
+   * Can you receive your payload's signal from further away than just across the room? Take it for a drive and see what range you get! 
  * If you're chasing a radiosonde, run a radiosonde_auto_rx station for a few days from home to make sure it can receive signals.
  * Does your 3G/4G modem work? Do you have enough data quota?
  * Check all the data-flows work as expected - can you receive telemetry from a RTTY/LoRA/Radiosonde payload and have a position end up on the map?
