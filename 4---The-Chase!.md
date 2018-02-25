@@ -33,11 +33,11 @@ I would also strongly suggest having a look at some of the ['sidecar' utilities]
 For SummaryGUI to work, you need a source of 'Payload Summary' packets. [OziMux](https://github.com/projecthorus/horus_utils/wiki#data-selection---ozimux) can produce these, as can radiosonde_auto_rx, with the right [configuration settings](https://github.com/projecthorus/radiosonde_auto_rx/wiki/Configuration-Settings#payload-summary-output). 
 
 ## On the Launch Day (Before Launch!)
- * Download the latest wind data!
- * Configure oziplotter.conf with the particular for your flight, including:
+ * Download the latest wind data using WindGrabber
+ * Configure oziplotter.conf with the particulars for your flight, including:
    * Target [Ascent Rate](http://habhub.org/calc/)
    * Expected [Burst Altitude](http://habhub.org/calc/)
-   * Expected Descent Rate - Calculator for this at the bottom of [this page](http://www.randomengineering.co.uk/Random_Aerospace/Parachutes.html).
+   * Expected Descent Rate (Calculator for this at the bottom of [this page](http://www.randomengineering.co.uk/Random_Aerospace/Parachutes.html).)
  * Check all your payloads are working before launch! Do they have GPS lock? Are they reporting a sensible position? If they report battery voltage, is it as expected? 
  * Fire up your receiver software, and OziPlotter - make sure data is appearing on the map!
 
