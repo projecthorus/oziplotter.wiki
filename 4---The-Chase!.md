@@ -1,8 +1,41 @@
 # The Chase! (Or, what you need to do before/during a balloon launch)
 
-1. Helium
-2. Launch
-3. ???
-4. Profit!
+This page is not intended to be a guide on how to launch a high-altitude weather balloon! Hopefully if you've come this far, you're in one of two situations:
+ * You're looking at chasing a radiosonde launch, or maybe help out with tracking someone else's balloon launch.
+ * You're launching your own high-altitude balloon, have tested your balloon payloads, and are well abreast of all relevant regulations relating to balloon launches!
 
-TODO. :-)
+Dave Ackerman's ['High Altitude Ballooning, From the Ground Up (and back again!)'](http://www.daveakerman.com/?p=1732) blog post is an excellent guide to all things ballooning, and is well worth a read.
+
+So, here are a few points on how to best make use of OziPlotter and the mapping systems.
+
+## Chase-Car Equipment
+You will need at least the following equipment in your balloon chase car:
+
+ * 3G/4G Modem (either a dedicated modem, or phone tethering) - While OziExplorer does allow you to use saved topographical maps, it's often more useful to be able to switch to [Internet Maps](http://www.oziexplorer3.com/eng/osm.html) (i.e. Google Satellite) when getting closer towards landing, hence a reliable internet connection is advised. If you think you're going to be going on the fringes of mobile phone coverage, then get and use an external antenna.
+ * A laptop computer. Make sure that either the batteries will last, or you have some way of charging it!
+ * A Radio receiver. This could be:
+   * Some kind of SSB radio, to [receive RTTY telemetry using dl-fldigi](http://ukhas.org.uk/guides:tracking_guide).
+   * A Raspberry Pi + RTLSDR, running [radiosonde_auto_rx](https://github.com/projecthorus/radiosonde_auto_rx/wiki)] (This will need to be on the same network as the laptop computer!)
+   * Some form of LoRa receiver, either using Dave's [LoRa Gateway](http://www.daveakerman.com/?p=1719) or the Project Horus [LoRaUDPServer](https://github.com/projecthorus/horus_utils/wiki#loraudpserver). 
+ * A GPS receiver of some sort, so you can see your own position in OziExplorer. There's some information on how to set up a GPS with OziExplorer [available here](http://www.oziexplorer3.com/eng/faq_gps.html).
+
+## Before the Launch Day
+Test everything as much as possible! As a very non-exhaustive list:
+ * Make sure telemetry payloads and radio receivers work as expected.
+ * If you're chasing a radiosonde, run a radiosonde_auto_rx station for a few days from home to make sure it can receive signals.
+ * Does your 3G/4G modem work? Do you have enough data quota?
+ * Check all the data-flows work as expected - can you receive telemetry from a RTTY/LoRA/Radiosonde payload and have a position end up on the map?
+ * Can you download wind data for your area with [WindGrabber](https://github.com/projecthorus/oziplotter/wiki/2---Configuration#windgrabberbat), and do you see flight path predictions show up on the map? 
+
+## On the Launch Day (Before Launch!)
+ * Download the latest wind data!
+ * Configure oziplotter.conf with the particular for your flight, including:
+   * Target [Ascent Rate](http://habhub.org/calc/)
+   * Expected [Burst Altitude](http://habhub.org/calc/)
+   * Expected Descent Rate - Calculator for this at the bottom of [this page](http://www.randomengineering.co.uk/Random_Aerospace/Parachutes.html).
+ * Check all your payloads are working before launch! Do they have GPS lock? Are they reporting a sensible position? If they report battery voltage, is it as expected? 
+
+
+
+
+TBC. :-)
