@@ -19,7 +19,8 @@ Usage instructions for OziExplorer are out of scope for this user guide. Read th
 * OziExplorer is available here: http://oziexplorer3.com/eng/oziexplorer.html
 
 #### OziAPI
-OziPlotter uses [OziAPI.dll](http://www.oziexplorer3.com/oziapi/oziapi.html) to allow plotting of data into OziExplorer. Download the DLL file from [here](http://www.oziexplorer3.com/oziapi/oziapi_dll.zip) and place it into `./bin/`. 
+OziPlotter uses [OziAPI.dll](http://www.oziexplorer3.com/oziapi/oziapi.html) to allow plotting of data into OziExplorer. 
+* Download the DLL file from [here](http://www.oziexplorer3.com/oziapi/oziapi_dll.zip) and place it into `./bin/`. 
 
 ### Java JDK
 OziPlotter is written in Java, and must be compiled before use. Because the OziAPI interface is 32-bit, we have to use a 32-bit version of the Java JDK. 
@@ -48,7 +49,7 @@ After installing Anaconda, open an *administrator* command prompt and run the fo
 * `conda install gdal`
 * `pip install crcmod`
 
-Note that on Windows you also need to install the [Visual C++ 2008 Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=26368&ranMID=24542&ranEAID=TnL5HPStwNw&ranSiteID=TnL5HPStwNw-LlmdBk4XVrcPuOVDR8ONKA&tduid=(01174a65b485bdf3885d3de68395d4e3)(256380)(2459594)(TnL5HPStwNw-LlmdBk4XVrcPuOVDR8ONKA)()) for GDAL to import in Python correctly.
+On Windows you also need to install the [Visual C++ 2008 Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=26368&ranMID=24542&ranEAID=TnL5HPStwNw&ranSiteID=TnL5HPStwNw-LlmdBk4XVrcPuOVDR8ONKA&tduid=(01174a65b485bdf3885d3de68395d4e3)(256380)(2459594)(TnL5HPStwNw-LlmdBk4XVrcPuOVDR8ONKA)()) for GDAL to work correctly with Python.
 
 ### CUSF Standalone Predictor
 The [Cambridge University Spaceflight Standalone Predictor](https://github.com/jonsowman/cusf-standalone-predictor) is used to run flight path predictions. Unfortunately, no Windows binary release is available.
