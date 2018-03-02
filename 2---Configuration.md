@@ -18,7 +18,7 @@ Refer to the [documentation for get_wind_data.py](https://github.com/projecthoru
 * PREDBURST - The predicted burst altitude for your flight.
 * LAUNCHLAT / LAUNCHLON - The lat/long of your launch site. These values are only used to plot a waypoint on the map.
 
-Refer to ['OziPlotter.conf'](https://github.com/projecthorus/oziplotter/blob/master/OziPlotter.conf) for other customizable parameters.
+Refer to ['OziPlotter.conf'](https://github.com/projecthorus/oziplotter/blob/master/OziPlotter.conf) for other customisable parameters (such as track colours).
 
 Next: [Data Sources](https://github.com/projecthorus/oziplotter/wiki/3---Data-Sources)
 
