@@ -1,7 +1,7 @@
 # 1 - Dependencies
 
 ## Operating System
-* OziPlotter has currently only been tested under Windows 7. Windows 10 may work, but has not been tried. (If you get it running on Windows 10, let us know!)
+* OziPlotter has currently been tested under Windows 7 and Windows 10.
 
 ## Software Dependencies
 There are numerous dependencies required for OziPlotter to work. Make sure all of the following are satisfied before attempting to run OziPlotter.
