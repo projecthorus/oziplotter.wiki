@@ -76,7 +76,7 @@ Once you've done all of the above, you should have the following files within `.
 * cygglib-2.0-0.dll
 * cygiconv-2.dll
 * cygintl-8.dll
-* cygpcre-0.dll
+* cygpcre-1.dll
 * cygwin1.dll
 * pred.exe
 
