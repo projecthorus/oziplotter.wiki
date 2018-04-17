@@ -44,6 +44,8 @@ Python is used to [gather wind data](./bin/get_wind_data.py) from the NOAA NOMAD
 
 We recommend the use of the [Anaconda Python Distribution](https://www.anaconda.com/download/#windows) as a means of obtaining Python under Windows. Make sure to download the Python 2.7 version!
 
+**When installing make sure the 'Add Anaconda Python to system PATH' tick-box is checked, else the below commands will not work.**
+
 #### Required Python Libraries
 After installing Anaconda, open an *administrator* command prompt and run the following commands to install various required libraries:
 * `conda install gdal`
